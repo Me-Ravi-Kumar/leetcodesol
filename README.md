@@ -84,6 +84,7 @@ i am solving leetcode problems on this branch and making my code public
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/2409-count-days-spent-together) |
 | [3525-find-x-value-of-array-ii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/3525-find-x-value-of-array-ii) |
@@ -162,6 +163,7 @@ i am solving leetcode problems on this branch and making my code public
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1201-ugly-number-iii) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -285,9 +287,30 @@ i am solving leetcode problems on this branch and making my code public
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
