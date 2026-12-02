@@ -20,6 +20,7 @@ i am solving leetcode problems on this branch and making my code public
 | [0090-subsets-ii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/0216-combination-sum-iii) |
 | [0835-image-overlap](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/0835-image-overlap) |
+| [1202-smallest-string-with-swaps](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1254-number-of-closed-islands) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -49,6 +50,7 @@ i am solving leetcode problems on this branch and making my code public
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0138-copy-list-with-random-pointer](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/0138-copy-list-with-random-pointer) |
+| [1202-smallest-string-with-swaps](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1202-smallest-string-with-swaps) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -69,6 +71,7 @@ i am solving leetcode problems on this branch and making my code public
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/0301-remove-invalid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1254-number-of-closed-islands) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -117,6 +120,7 @@ i am solving leetcode problems on this branch and making my code public
 | [1021-remove-outermost-parentheses](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -142,6 +146,7 @@ i am solving leetcode problems on this branch and making my code public
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -172,6 +177,7 @@ i am solving leetcode problems on this branch and making my code public
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1202-smallest-string-with-swaps) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -273,6 +279,7 @@ i am solving leetcode problems on this branch and making my code public
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
