@@ -127,6 +127,7 @@ i am solving leetcode problems on this branch and making my code public
 | [2409-count-days-spent-together](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/3498-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -198,6 +199,7 @@ i am solving leetcode problems on this branch and making my code public
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/0876-middle-of-the-linked-list) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Me-Ravi-Kumar/leetcodesol/tree/master/3884-first-matching-character-from-both-ends) |
 ## Segment Tree
 |  |
 | ------- |
